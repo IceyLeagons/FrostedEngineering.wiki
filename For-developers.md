@@ -1,7 +1,7 @@
 ## 1, Setting up your workspace
 _Please note, that the plugin isn't ready yet, therefore you can't find it in the repository!_
 ### Maven
-`
+`xml
 <repository>
   <id>IceyRepo</id>
   <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
