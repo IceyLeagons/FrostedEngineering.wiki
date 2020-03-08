@@ -2,10 +2,12 @@
 _Please note, that the plugin isn't ready yet, therefore you can't find it in the repository!_
 ### Maven
 ```xml
-<repository>
-  <id>IceyRepo</id>
-  <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-</repository>
+<repositories>
+  <repository>
+    <id>IceyRepo</id>
+    <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+  </repository>
+</repositories>
 ```
 ```xml
 <dependency>
@@ -18,7 +20,7 @@ _Please note, that the plugin isn't ready yet, therefore you can't find it in th
 ```gradle
 repositories {
     maven {
-        url "http://repo.mycompany.com/maven2"
+        url "https://oss.sonatype.org/content/repositories/snapshots/"
     }
 }
 ```
