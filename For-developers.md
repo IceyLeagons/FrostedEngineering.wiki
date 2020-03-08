@@ -10,11 +10,13 @@ _Please note, that the plugin isn't ready yet, therefore you can't find it in th
 </repositories>
 ```
 ```xml
-<dependency>
-  <groupId>net.iceyleagons</groupId>
-  <artifactId>FrostedEngineering</artifactId>
-  <version>X.X.X-SNAPSHOT</version>
-</dependency>
+<dependencies>
+  <dependency>
+    <groupId>net.iceyleagons</groupId>
+    <artifactId>FrostedEngineering</artifactId>
+    <version>X.X.X-SNAPSHOT</version>
+  </dependency>
+</dependencies>
 ```
 ### Gradle
 ```gradle
@@ -24,4 +26,8 @@ repositories {
     }
 }
 ```
-`this is for gradle`
+```gradle
+dependencies {
+    implementation 'net.iceyleagons:FrostedEngineering:X.X.X-SNAPSHOT'
+}
+```
