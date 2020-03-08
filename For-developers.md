@@ -15,4 +15,11 @@ _Please note, that the plugin isn't ready yet, therefore you can't find it in th
 </dependency>
 ```
 ### Gradle
+```json
+repositories {
+    maven {
+        url "http://repo.mycompany.com/maven2"
+    }
+}
+```
 `this is for gradle`
